@@ -1,1 +1,9 @@
-# CS255
+The DriverPass project is an online system that assists students/customers to pass their driving exams at the DMV by the client Liam. It is a cloud-based web application that handles students taking practice exams, book driving lessons with instructors, and review their progress as they go through the program.  
+
+I believe that I was able to take the interview that occurred with the client Liam and create diagrams and documents in an organized way. The business requirements document detailed the purpose, goals, and business requirements of the DriverPass system from the interview. The system design document included proper models using UML to describe the systems in DriverPass. 
+
+I would have to pick the UML diagrams in what I would like to revise, I want to continue to develop these skills and have them be more presentable than they currently are. I would try to view more tutorials and practice how to make them neater and more professional compared to the diagrams I created.  
+
+The user’s needs were interpreted from the requirements gathered during the interview, so that all requirements needed for the project were understood and represented in the business requirements document. It is important to consider the user’s needs when designing because it allows for a quicker completion time without too much back and forth from the user and the company, saving on budget and resources. 
+
+Designing software involves gathering requirements, so far through courses taken, the requirements are in form of interviews where clients are asking for a program or software to be created in a specific way that they envision. I know once in the field, requirements could be via surveys, interviews, or other methods. So far I’ve used project roadmaps with milestones to complete programs for courses and has proven effective thus far.  
